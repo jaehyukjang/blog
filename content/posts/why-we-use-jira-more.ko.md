@@ -33,7 +33,7 @@ cover:
 
 지금은 Claude Code와 작업하는 과정에서 Jira 기록도 함께 남깁니다. Claude Code를 오픈소스 MCP 서버인 [mcp-atlassian](https://github.com/sooperset/mcp-atlassian)으로 Jira에 연결하고, 지침 파일에 작업을 시작하면 티켓을 만들고, 진행 중에는 결정과 결과를 기록하고, 끝나면 검증 내용을 정리해 완료로 옮기도록 적어 두었습니다. 무엇을 왜 하려는지 이야기하면 그 내용이 티켓이 되고, 작업 중에 내린 결정과 검증 결과도 같은 티켓에 남습니다. 작업 내용을 Jira에 따로 정리하는 수고가 크게 줄었습니다.
 
-![Claude Code와 작업하며 MCP를 통해 Jira에 이슈, 작업 결과와 검증 내용을 기록하는 흐름](/images/jira-claude-workflow.svg)
+{{< theme-diagram light="/images/jira-claude-workflow-light.svg" dark="/images/jira-claude-workflow.svg" alt="Claude Code와 작업하며 MCP를 통해 Jira에 이슈, 작업 결과와 검증 내용을 기록하는 흐름" >}}
 
 *Claude Code와 작업하면서 MCP를 통해 Jira에 티켓과 작업 결과, 검증 내용을 함께 남깁니다. 실제 화면이 아닌 작업 흐름을 표현한 개념도입니다.*
 
@@ -53,7 +53,7 @@ cover:
 
 그 빈자리를 채운 게 Jira였습니다. 사람끼리 협업하려고 원래 쓰던 도구가 에이전트 사이에서도 작업 맥락을 공유하는 곳이 됐습니다. 제 작업에 동료의 작업이 먼저 끝나야 하는 부분이 있으면, 에이전트가 관련 티켓을 읽고 어디까지 진행됐고 무엇이 남았는지 확인할 수 있습니다. 운영 에이전트는 장애를 조사하면서 같은 시스템에 최근 어떤 변경이 있었는지 티켓에서 찾아봅니다. 각자 남긴 기록이 다른 사람과 에이전트가 다음 일을 진행하는 데 필요한 맥락이 되는 것입니다.
 
-![각자의 작업 공간에 분리된 맥락과, Jira를 통해 사람과 에이전트가 작업 상태·결정·이력·검증을 공유하는 구조의 비교](/images/jira-shared-work-context.svg)
+{{< theme-diagram light="/images/jira-shared-work-context-light.svg" dark="/images/jira-shared-work-context.svg" alt="각자의 작업 공간에 분리된 맥락과, Jira를 통해 사람과 에이전트가 작업 상태·결정·이력·검증을 공유하는 구조의 비교" >}}
 
 *각자의 작업 공간에 남긴 맥락을 Jira의 업무 기록으로 공유합니다. 개인 세션이나 메모리 전체를 공유하는 것이 아니라, 함께 일하는 데 필요한 진행 상황과 결정, 검증 결과를 남깁니다.*
 

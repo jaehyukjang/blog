@@ -29,6 +29,9 @@ AFINIT에서 Data Engineering 팀을 리딩하고 있습니다. 인도 시장의
 
 ## Writing
 
+### AFINIT 기술 블로그
+
+- [AIOps로 가는 세 가지 질문](https://blog.afinit.com/aiops-agent-architecture)
 - [AI-Ready Data Platform으로 가는 세 가지 질문](https://blog.afinit.com/ai-ready-data-platform)
 - [Apache Iceberg 테이블 운영 실전기: 스냅샷 관리부터 Compaction까지](https://blog.afinit.com/apache-iceberg-table-operations)
 - [CDC가 데이터 플랫폼을 바꾸는 방식: CDC-based Incremental Replication](https://blog.afinit.com/cdc-incremental-replication)

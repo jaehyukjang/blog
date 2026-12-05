@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-label="Isolated and shared work context">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#252b33} .line{fill:none;stroke:#8291a3;stroke-width:3}</style>
+<rect x="30" y="20" width="1340" height="76" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="58" text-anchor="middle" dominant-baseline="middle" font-size="34" font-weight="700">Isolated work context</text>
+<rect x="30" y="130" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="240" y="176" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Engineer A + AI</text>
+<path d="M240 222 L240 270" fill="none" stroke="#8291a3" stroke-width="4"/>
+<rect x="30" y="270" width="420" height="130" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="240" y="314" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="700">Own context</text>
+<text x="240" y="360" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Session / Memory</text>
+<rect x="490" y="130" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="176" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Engineer B + AI</text>
+<path d="M700 222 L700 270" fill="none" stroke="#8291a3" stroke-width="4"/>
+<rect x="490" y="270" width="420" height="130" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="700" y="314" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="700">Own context</text>
+<text x="700" y="360" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Session / Memory</text>
+<rect x="950" y="130" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="1160" y="176" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Ops Agent</text>
+<path d="M1160 222 L1160 270" fill="none" stroke="#8291a3" stroke-width="4"/>
+<rect x="950" y="270" width="420" height="130" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="1160" y="314" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="700">Own context</text>
+<text x="1160" y="360" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Session / Memory</text>
+<rect x="190" y="430" width="1020" height="58" rx="18" fill="#f7f8fa" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="459" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Work context stays within each workspace.</text>
+<path d="M30 523 L1370 523" fill="none" stroke="#8291a3" stroke-width="4"/>
+<rect x="30" y="558" width="1340" height="76" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="596" text-anchor="middle" dominant-baseline="middle" font-size="34" font-weight="700">Shared work context</text>
+<rect x="30" y="670" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="240" y="716" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Engineer A + AI</text>
+<path d="M240 780 L240 850" fill="none" stroke="#527aaa" stroke-width="4"/>
+<path d="M230 794 L240 780 L250 794 M230 836 L240 850 L250 836" fill="none" stroke="#527aaa" stroke-width="4"/>
+<rect x="490" y="670" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="716" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Engineer B + AI</text>
+<path d="M700 780 L700 850" fill="none" stroke="#527aaa" stroke-width="4"/>
+<path d="M690 794 L700 780 L710 794 M690 836 L700 850 L710 836" fill="none" stroke="#527aaa" stroke-width="4"/>
+<rect x="950" y="670" width="420" height="92" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="1160" y="716" text-anchor="middle" dominant-baseline="middle" font-size="29" font-weight="400">Ops Agent</text>
+<path d="M1160 780 L1160 850" fill="none" stroke="#527aaa" stroke-width="4"/>
+<path d="M1150 794 L1160 780 L1170 794 M1150 836 L1160 850 L1170 836" fill="none" stroke="#527aaa" stroke-width="4"/>
+<rect x="30" y="868" width="1340" height="154" rx="18" fill="#eef3f8" stroke="#527aaa" stroke-width="2"/>
+<text x="700" y="909" text-anchor="middle" dominant-baseline="middle" font-size="38" font-weight="700" style="fill:#527aaa">Jira</text>
+<rect x="60" y="947" width="290" height="52" rx="18" fill="#e2eaf4" stroke="#829bb9" stroke-width="2"/>
+<text x="205" y="973" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Work status</text>
+<rect x="390" y="947" width="290" height="52" rx="18" fill="#e2eaf4" stroke="#829bb9" stroke-width="2"/>
+<text x="535" y="973" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Decisions</text>
+<rect x="720" y="947" width="290" height="52" rx="18" fill="#e2eaf4" stroke="#829bb9" stroke-width="2"/>
+<text x="865" y="973" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">History</text>
+<rect x="1050" y="947" width="290" height="52" rx="18" fill="#e2eaf4" stroke="#829bb9" stroke-width="2"/>
+<text x="1195" y="973" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Verification</text>
+<rect x="190" y="1052" width="1020" height="52" rx="18" fill="#f7f8fa" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="1078" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="400">Shared context across people and agents.</text>
+</svg>

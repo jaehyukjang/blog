@@ -53,7 +53,7 @@ OpenClaw를 처음 알게 된 것은 2026년 1월 말, 아직 Clawdbot이라는 
 
 ## 2. OpenClaw로 운영 에이전트 구성하기
 
-![Slack, OpenClaw 기본 기능, 팀별 확장 기능과 데이터 플랫폼의 관계를 보여주는 구성도](/images/openclaw-aiops-components-vector.png)
+{{< theme-diagram light="/images/openclaw-aiops-components-vector.png" alt="Slack, OpenClaw 기본 기능, 팀별 확장 기능과 데이터 플랫폼의 관계를 보여주는 구성도" >}}
 
 *OpenClaw의 기본 기능과 팀에 맞춘 확장 기능을 나타낸 개념도입니다. 연결선은 구성 요소 간의 관계를 나타내며, 메시지 처리 순서나 실행 환경의 경계를 뜻하지 않습니다.*
 
@@ -102,7 +102,7 @@ OpenClaw가 제공하는 스킬과 플러그인 구조를 활용했습니다. �
 
 저희는 프레임워크의 보안 패치와 별개로, 운영 환경에서 접근 범위와 실행 권한을 제한해야 한다고 판단했습니다. 공개 스킬의 사용을 제한하고, 실행 환경을 격리하고, 에이전트에 부여하는 권한을 좁히는 방향으로 운영 환경을 구성했습니다.
 
-![네트워크 접근, 스킬 관리, 셸 실행 격리, 접근 권한의 네 가지 보안 통제와 행동 지침·권한 통제의 차이](/images/openclaw-security-controls.png)
+{{< theme-diagram light="/images/openclaw-security-controls.png" alt="네트워크 접근, 스킬 관리, 셸 실행 격리, 접근 권한의 네 가지 보안 통제와 행동 지침·권한 통제의 차이" >}}
 
 *여러 보안 통제를 함께 적용한 모습을 개념적으로 표현했습니다. 중첩된 박스는 실제 실행 환경의 포함 관계를 뜻하지 않습니다.*
 
