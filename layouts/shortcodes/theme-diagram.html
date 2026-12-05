@@ -1,0 +1,6 @@
+<div class="theme-diagram">
+  {{- $light := .Get "light" -}}
+  {{- $dark := .Get "dark" -}}
+  <img class="diagram-light" src="{{ $light | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+  <img class="diagram-dark{{ if not $dark }} diagram-tone-dark{{ end }}" src="{{ or $dark $light | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+</div>

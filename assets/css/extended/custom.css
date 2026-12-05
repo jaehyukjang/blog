@@ -1,4 +1,12 @@
 /* Table header styling */
+.theme-diagram .diagram-dark { display: none; }
+html[data-theme="dark"] .theme-diagram .diagram-light { display: none; }
+html[data-theme="dark"] .theme-diagram .diagram-dark { display: block; }
+/* Preserve transparent PNG backgrounds while adapting legacy light diagrams. */
+.theme-diagram .diagram-tone-dark {
+  filter: invert(0.88) hue-rotate(180deg) saturate(0.65);
+}
+
 .post-content table thead th {
   background-color: rgba(128, 128, 128, 0.15);
   font-weight: 700;

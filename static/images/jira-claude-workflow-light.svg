@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-label="Claude Code records work in Jira through MCP">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#252b33} .line{fill:none;stroke:#8291a3;stroke-width:3}</style>
+<rect x="24" y="24" width="570" height="516" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<circle cx="60" cy="60" r="8" fill="#cf8376"/>
+<circle cx="88" cy="60" r="8" fill="#d7bc78"/>
+<circle cx="116" cy="60" r="8" fill="#85ac91"/>
+<text x="309" y="115" text-anchor="middle" dominant-baseline="middle" font-size="38" font-weight="700" style="fill:#986b4a">Claude Code</text>
+<text x="62" y="206" text-anchor="start" dominant-baseline="middle" font-size="29" font-weight="700">&gt; Let&#x27;s update the pipeline.</text>
+<circle cx="82" cy="295" r="20" fill="#e1e8f0"/>
+<text x="82" y="295" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">1</text>
+<text x="120" y="295" text-anchor="start" dominant-baseline="middle" font-size="29" font-weight="400">Create issue</text>
+<circle cx="82" cy="370" r="20" fill="#e1e8f0"/>
+<text x="82" y="370" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">2</text>
+<text x="120" y="370" text-anchor="start" dominant-baseline="middle" font-size="29" font-weight="400">Implement &amp; verify</text>
+<circle cx="82" cy="445" r="20" fill="#e1e8f0"/>
+<text x="82" y="445" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">3</text>
+<text x="120" y="445" text-anchor="start" dominant-baseline="middle" font-size="29" font-weight="400">Record results</text>
+<rect x="623" y="228" width="154" height="58" rx="18" fill="#f2f5f8" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="257" text-anchor="middle" dominant-baseline="middle" font-size="28" font-weight="700">MCP</text>
+<path d="M619 328 L781 328" fill="none" stroke="#527aaa" stroke-width="4"/>
+<path d="M763 310 L781 328 L763 346" fill="none" stroke="#527aaa" stroke-width="4"/>
+<rect x="806" y="24" width="570" height="516" rx="18" fill="#eef3f8" stroke="#527aaa" stroke-width="2"/>
+<text x="852" y="97" text-anchor="start" dominant-baseline="middle" font-size="42" font-weight="700" style="fill:#527aaa">Jira</text>
+<rect x="842" y="155" width="498" height="80" rx="18" fill="#e2eaf4" stroke="#829bb9" stroke-width="2"/>
+<text x="1091" y="195" text-anchor="middle" dominant-baseline="middle" font-size="31" font-weight="400">Update pipeline</text>
+<path d="M850 290 l9 10 l18 -24" fill="none" stroke="#50816d" stroke-width="4"/>
+<text x="896" y="290" text-anchor="start" dominant-baseline="middle" font-size="30" font-weight="400">Issue created</text>
+<path d="M850 358 l9 10 l18 -24" fill="none" stroke="#50816d" stroke-width="4"/>
+<text x="896" y="358" text-anchor="start" dominant-baseline="middle" font-size="30" font-weight="400">Results recorded</text>
+<path d="M850 426 l9 10 l18 -24" fill="none" stroke="#50816d" stroke-width="4"/>
+<text x="896" y="426" text-anchor="start" dominant-baseline="middle" font-size="30" font-weight="400">Verification added</text>
+<rect x="1190" y="478" width="150" height="42" rx="18" fill="#e4f0e9" stroke="#7c9d8e" stroke-width="2"/>
+<text x="1265" y="499" text-anchor="middle" dominant-baseline="middle" font-size="22" font-weight="700" style="fill:#47745e">DONE</text>
+<rect x="180" y="577" width="1040" height="54" rx="18" fill="#f7f8fa" stroke="#8291a3" stroke-width="2"/>
+<text x="700" y="604" text-anchor="middle" dominant-baseline="middle" font-size="27" font-weight="400">Working with Claude Code, recording in Jira.</text>
+</svg>

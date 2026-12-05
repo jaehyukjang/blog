@@ -53,7 +53,7 @@ Getting the features we needed did not solve every operational problem. Section 
 
 ## 2. Building the Operations Agent on OpenClaw
 
-![Diagram showing the relationship between Slack, OpenClaw's built-in features, team-specific extensions, and the data platform](/images/openclaw-aiops-components-vector.png)
+{{< theme-diagram light="/images/openclaw-aiops-components-vector.png" alt="Diagram showing the relationship between Slack, OpenClaw's built-in features, team-specific extensions, and the data platform" >}}
 
 *A conceptual diagram of OpenClaw's built-in features and our team-specific extensions. The lines show relationships between components, not message flow or execution boundaries.*
 
@@ -102,7 +102,7 @@ By early February 2026, when we adopted OpenClaw, several security issues had al
 
 We decided that, separately from the framework's security patches, we needed to limit access and execution privileges in our own environment. We set it up to restrict public skills, isolate the execution environment, and narrow the permissions granted to the agent.
 
-![Four security controls covering network access, skills, shell isolation and permissions, with behavioral instructions distinguished from enforced permissions](/images/openclaw-security-controls.png)
+{{< theme-diagram light="/images/openclaw-security-controls.png" alt="Four security controls covering network access, skills, shell isolation and permissions, with behavioral instructions distinguished from enforced permissions" >}}
 
 *A conceptual view of complementary security controls. Nested boxes do not represent physical runtime containment.*
 

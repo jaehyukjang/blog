@@ -29,6 +29,9 @@ This is where I write about things I learn along the way.
 
 ## Writing
 
+### AFINIT Tech Blog (KOR)
+
+- [Three Questions on the Way to AIOps](https://blog.afinit.com/aiops-agent-architecture)
 - [Three Questions on the Way to an AI-Ready Data Platform](https://blog.afinit.com/ai-ready-data-platform)
 - [Apache Iceberg Table Operations in Practice: From Snapshot Management to Compaction](https://blog.afinit.com/apache-iceberg-table-operations)
 - [How CDC Changes Data Platforms: CDC-based Incremental Replication](https://blog.afinit.com/cdc-incremental-replication)
