@@ -3,7 +3,7 @@ title: "OpenClaw for AIOps: Lessons from Running AI Agents in Production"
 date: 2026-12-06T00:00:00+09:00
 draft: false
 tags: ["ai-agent", "openclaw", "aiops", "data-engineering"]
-description: "How our data engineering team built an operations agent on OpenClaw: why we chose the framework, how we extended it with skills and plugins, how we controlled security risks, and what went wrong in production."
+description: "How we adopted and operated OpenClaw for AIOps in a data engineering team, covering AI agent extensibility, security, production challenges, and lessons learned."
 cover:
   image: "/images/aiops-with-openclaw-cover.png"
   alt: "AI operations agent working inside a glass-walled room"
