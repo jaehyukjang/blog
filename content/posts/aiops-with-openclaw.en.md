@@ -1,5 +1,5 @@
 ---
-title: "AIOps with OpenClaw: From Adoption to Lessons from Production"
+title: "OpenClaw for AIOps: Lessons from Running AI Agents in Production"
 date: 2026-12-06T00:00:00+09:00
 draft: false
 tags: ["ai-agent", "openclaw", "aiops", "data-engineering"]
