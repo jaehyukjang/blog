@@ -1,5 +1,5 @@
 ---
-title: "Why We Use Jira More in the Age of AI Agents"
+title: "Will AI Agents Kill SaaS? Why Our Team Uses Jira More"
 date: 2026-12-13T00:00:00+09:00
 draft: false
 tags: ["ai-agent", "jira", "saas", "engineering-culture"]
