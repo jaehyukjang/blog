@@ -29,6 +29,12 @@ This is where I write about things I learn along the way.
 
 ## Writing
 
+### Start here
+
+- [The Hidden Cost of CDC Pipelines](/en/posts/cdc-small-file-hidden-cost/) — tracing a hidden cost in a data platform
+- [Debezium Does Not Replicate the Source As-Is](/en/posts/debezium-cdc-silent-data-errors/) — why a healthy-looking pipeline still needs data checks
+- [OpenClaw for AIOps](/en/posts/aiops-with-openclaw/) — the choices we changed while putting an AI agent into team operations
+
 ### AFINIT Tech Blog (KOR)
 
 - [Three Questions on the Way to AIOps](https://blog.afinit.com/aiops-agent-architecture)

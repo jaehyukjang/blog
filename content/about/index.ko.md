@@ -29,6 +29,12 @@ AFINIT에서 Data Engineering 팀을 리딩하고 있습니다. 인도 시장의
 
 ## Writing
 
+### Start here
+
+- [CDC 파이프라인의 숨겨진 비용](/posts/cdc-small-file-hidden-cost/) — 데이터 플랫폼의 숨은 비용을 추적한 과정
+- [Debezium은 소스를 그대로 복제하지 않는다](/posts/debezium-cdc-silent-data-errors/) — 정상처럼 보여도 데이터를 검증해야 하는 이유
+- [OpenClaw로 AIOps 하기](/posts/aiops-with-openclaw/) — AI 에이전트를 팀 운영에 붙이며 바꾼 선택들
+
 ### AFINIT 기술 블로그
 
 - [AIOps로 가는 세 가지 질문](https://blog.afinit.com/aiops-agent-architecture)
