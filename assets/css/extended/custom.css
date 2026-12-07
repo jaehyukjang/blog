@@ -31,3 +31,36 @@ html[data-theme="dark"] .theme-diagram .diagram-dark { display: block; }
 .post-tags {
   margin-top: 28px;
 }
+
+/* ---- 글 목록: 큰 커버 대신 오른쪽 작은 썸네일 ---- */
+.post-entry:has(.entry-cover) {
+  display: grid;
+  grid-template-columns: 1fr 168px;
+  column-gap: 20px;
+  align-items: center;
+}
+.post-entry:has(.entry-cover) > :not(.entry-cover):not(.entry-link) {
+  grid-column: 1;
+}
+.post-entry .entry-cover {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  margin: 0;
+}
+.post-entry .entry-cover img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+}
+@media (max-width: 600px) {
+  .post-entry:has(.entry-cover) {
+    grid-template-columns: 1fr 96px;
+    column-gap: 14px;
+  }
+}
+
+/* ---- 홈 소개 영역: 테마 기본 min-height(320px) 해제 ---- */
+.first-entry.home-info {
+  min-height: auto;
+  margin: 32px 0 32px;
+}
