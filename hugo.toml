@@ -48,7 +48,7 @@ enableRobotsTXT = true
     weight = 1
     [languages.ko.params.homeInfoParams]
       Title = "Backpressured"
-      Content = "Slowly draining the backlog"
+      Content = "*Slowly draining the backlog*  \n데이터 엔지니어로 일하며 배우고 생각한 것들을 기록합니다"
     [[languages.ko.menu.main]]
       identifier = "posts"
       name = "Posts"
@@ -76,7 +76,7 @@ enableRobotsTXT = true
     weight = 2
     [languages.en.params.homeInfoParams]
       Title = "Backpressured"
-      Content = "Slowly draining the backlog"
+      Content = "*Slowly draining the backlog*  \nNotes on what I learn and think about as a data engineer"
     [[languages.en.menu.main]]
       identifier = "posts"
       name = "Posts"
