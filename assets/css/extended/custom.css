@@ -64,3 +64,29 @@ html[data-theme="dark"] .theme-diagram .diagram-dark { display: block; }
   min-height: auto;
   margin: 32px 0 32px;
 }
+
+/* ---- 모바일(600px 이하): 글 목록은 텍스트 중심, 본문 표지는 낮게 ---- */
+@media (max-width: 600px) {
+  .post-entry:has(.entry-cover) {
+    display: block;
+  }
+  .post-entry .entry-cover {
+    display: none;
+  }
+  .post-entry {
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .post-entry .entry-header h2 {
+    font-size: 19px;
+    line-height: 1.35;
+  }
+  .post-single .entry-cover img {
+    max-height: 200px;
+    object-fit: cover;
+  }
+  .post-title {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+}

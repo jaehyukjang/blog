@@ -8,3 +8,13 @@
 {{- if .Params.hideDescription }}
 <style>.post-header .post-description { display: none; }</style>
 {{- end }}
+
+{{- /* Collapse the table of contents by default on narrow screens. */ -}}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.matchMedia("(max-width: 600px)").matches) {
+      var toc = document.querySelector("details.toc");
+      if (toc) toc.removeAttribute("open");
+    }
+  });
+</script>
