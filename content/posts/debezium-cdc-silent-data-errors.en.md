@@ -11,7 +11,7 @@ cover:
   relative: false
 ---
 
-In the company tech blog, I previously wrote about [redesigning our CDC pipeline with Debezium and Flink](https://blog.afinit.com/cdc-pipeline-debezium-flink), and later about [moving our replication model toward CDC-based incremental processing](https://blog.afinit.com/cdc-incremental-replication). The structure was simple: Debezium captured changes from MySQL, Kafka carried the events, and Flink replicated them into S3 and Iceberg tables.
+On the AFINIT team blog, I previously wrote about [redesigning our CDC pipeline with Debezium and Flink](https://blog.afinit.com/cdc-pipeline-debezium-flink), and later about [moving our replication model toward CDC-based incremental processing](https://blog.afinit.com/cdc-incremental-replication). The structure was simple: Debezium captured changes from MySQL, Kafka carried the events, and Flink replicated them into S3 and Iceberg tables.
 
 I will skip the architecture and the reasons behind that design here. This post is about what happened after that.
 

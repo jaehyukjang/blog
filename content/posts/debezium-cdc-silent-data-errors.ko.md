@@ -11,7 +11,7 @@ cover:
   relative: false
 ---
 
-회사 기술 블로그에서 [Debezium과 Flink로 CDC 파이프라인을 재설계](https://blog.afinit.com/cdc-pipeline-debezium-flink)하고, [이를 기반으로 데이터 복제 방식을 증분 처리 중심으로 전환한 이야기](https://blog.afinit.com/cdc-incremental-replication)를 다룬 적이 있습니다. MySQL의 변경분을 Debezium이 캡처하고, Kafka를 거쳐, Flink가 S3와 Iceberg 테이블로 복제하는 구조입니다.
+어피닛 팀 블로그에서 [Debezium과 Flink로 CDC 파이프라인을 재설계](https://blog.afinit.com/cdc-pipeline-debezium-flink)하고, [이를 기반으로 데이터 복제 방식을 증분 처리 중심으로 전환한 이야기](https://blog.afinit.com/cdc-incremental-replication)를 다룬 적이 있습니다. MySQL의 변경분을 Debezium이 캡처하고, Kafka를 거쳐, Flink가 S3와 Iceberg 테이블로 복제하는 구조입니다.
 
 전체 아키텍처와 선택 배경은 그 글들에서 다뤘으니 여기서는 생략하겠습니다. 이 글은 그 다음 이야기입니다.
 

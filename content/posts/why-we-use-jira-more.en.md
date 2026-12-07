@@ -86,3 +86,10 @@ I don't know whether Jira will keep playing that role. Another tool such as GitH
 Talk of AI replacing SaaS mostly focuses on agents doing what people used to do with software. But agents use software to do their work too. For our team, the Jira we already had became one of those tools.
 
 So when thinking about the future of SaaS, asking only whether people will keep using a tool may not be enough. Whether agents will keep needing it may become a new measure.
+
+---
+
+**Related posts**
+
+- [OpenClaw for AIOps](/en/posts/aiops-with-openclaw/) — how we introduced and run the operations agent that shares these Jira records
+- [Do Document Links Help AI Find What It Needs?](/en/posts/does-linking-knowledge-help-ai/) — an experiment on the team knowledge base our agents use

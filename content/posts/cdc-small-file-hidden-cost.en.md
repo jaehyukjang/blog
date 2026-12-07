@@ -264,4 +264,7 @@ If the answers are "requests exceed 40% of total S3 cost," "requests concentrate
 
 ---
 
-*For more details on the CDC pipeline architecture, see the [Afinit team blog](https://blog.afinit.com).*
+**Related posts**
+
+- [Debezium Does Not Replicate the Source As-Is](/en/posts/debezium-cdc-silent-data-errors/) — the same CDC pipeline, this time about data correctness instead of cost
+- [Apache Iceberg Table Operations in Practice](https://blog.afinit.com/apache-iceberg-table-operations) — compaction and snapshot management to reduce small files (AFINIT team blog, Korean)

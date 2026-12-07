@@ -163,7 +163,6 @@ Compaction은 원본 파일을 직접 교체하는 작업이므로, 데이터를
 
 ## 결과
 
-
 | 지표 | Before | After | 변화 |
 |------|--------|-------|------|
 | CDC _changes 파일 수 | 31,400,000 | 369,000 | -98.8% |
@@ -265,4 +264,7 @@ WHERE dt = '2026-03-01'
 
 ---
 
-*CDC 파이프라인 아키텍처에 대한 상세한 내용은 [Afinit 팀 블로그](https://blog.afinit.com)에서 확인할 수 있습니다.*
+**함께 읽기**
+
+- [Debezium은 소스를 그대로 복제하지 않는다](/posts/debezium-cdc-silent-data-errors/) — 같은 CDC 파이프라인에서 비용이 아니라 데이터 정확성을 다룬 글
+- [Apache Iceberg 테이블 운영 실전기](https://blog.afinit.com/apache-iceberg-table-operations) — small file을 줄이는 Compaction과 스냅샷 관리 (어피닛 팀 블로그)

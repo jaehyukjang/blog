@@ -118,3 +118,8 @@ precision은 0.31~0.56으로 recall보다 낮았습니다. 예를 들어 `gpt-5.
 다음에는 시스템·파이프라인·테이블 같은 엔티티와 관계를 명시적으로 모델링하고, 그래프DB와 GraphRAG를 통해 그 관계를 탐색에 활용해보려 합니다. 문서 간 링크로 연결한 Markdown 지식베이스와 어떤 차이가 있는지 확인해볼 생각입니다.
 
 ---
+
+**함께 읽기**
+
+- [OpenClaw로 AIOps 하기](/posts/aiops-with-openclaw/) — 이 지식베이스를 실제 운영 에이전트에 붙여 쓰는 이야기
+- [AI-Ready Data Platform으로 가는 세 가지 질문](https://blog.afinit.com/ai-ready-data-platform) — AI가 데이터를 이해하게 만드는 Context 설계 (어피닛 팀 블로그)
