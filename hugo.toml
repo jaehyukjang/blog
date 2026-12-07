@@ -41,6 +41,10 @@ enableRobotsTXT = true
     name = "email"
     url = "mailto:jjhyuk92@gmail.com"
 
+  [[params.socialIcons]]
+    name = "rss"
+    url = "index.xml"
+
 [languages]
   [languages.ko]
     languageCode = "ko"

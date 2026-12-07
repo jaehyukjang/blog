@@ -118,3 +118,8 @@ There are limits to this experiment. It used only 43 documents and 15 questions,
 Next, I want to explicitly model entities such as systems, pipelines, and tables, along with their relationships, and use a graph database and GraphRAG to explore those relationships. I want to see how that compares with a Markdown knowledge base connected by document links.
 
 ---
+
+**Related posts**
+
+- [OpenClaw for AIOps](/en/posts/aiops-with-openclaw/) — putting this knowledge base to work in a real operations agent
+- [Three Questions on the Way to an AI-Ready Data Platform](https://blog.afinit.com/ai-ready-data-platform) — designing context so AI can understand our data (AFINIT team blog, Korean)

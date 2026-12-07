@@ -178,5 +178,9 @@ For our team of four handling both development and operations, building and main
 
 OpenClaw is [used for a wide range of purposes](https://openclaw.ai/showcase), from personal assistant tasks like email and calendar management to website development, deployment automation, and smart home control. In our experience so far, **it also works well as the foundation for an operations agent.** In production, we rely on it to respond to alerts, query systems, and check the state of things after an action. We needed security controls and operational fixes, and there are still constraints to solve, but based on our experience so far, we are glad we adopted it.
 
-The design principles behind this agent are covered in [Three Questions on the Road to AIOps](https://blog.afinit.com/aiops-agent-architecture) (in Korean) on our company tech blog.
+---
 
+**Related posts**
+
+- [Do Document Links Help AI Find What It Needs?](/en/posts/does-linking-knowledge-help-ai/) — an experiment on whether links help AI navigate the team knowledge base the agent relies on
+- [Three Questions on the Way to AIOps](https://blog.afinit.com/aiops-agent-architecture) — the design principles behind this agent (AFINIT team blog, Korean)
