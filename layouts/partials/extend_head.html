@@ -2,6 +2,19 @@
 {{- if hugo.IsProduction }}
 <script data-goatcounter="https://backpressured.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+
+{{- /* GA4 ignores ?ref=; map it to utm_source so in-app visits without a Referer aren't counted as Direct.
+       Must run before the GA config call, which reads the page URL. */ -}}
+<script>
+  (function () {
+    var url = new URL(window.location.href);
+    var ref = url.searchParams.get("ref");
+    if (!ref || url.searchParams.has("utm_source")) return;
+    url.searchParams.set("utm_source", ref);
+    url.searchParams.set("utm_medium", "referral");
+    history.replaceState(history.state, "", url);
+  })();
+</script>
 {{- end }}
 
 {{- /* hideDescription: keep description for meta tags/SEO but don't render it under the title. */ -}}
