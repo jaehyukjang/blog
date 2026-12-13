@@ -3,7 +3,7 @@ title: "Will AI Agents Kill SaaS? Why Our Team Uses Jira More"
 date: 2026-12-13T00:00:00+09:00
 draft: false
 tags: ["ai-agent", "jira", "saas", "engineering-culture"]
-description: "AI agents are changing how teams use SaaS. Our engineering team's experience with Jira shows how AI can reduce documentation friction and make shared knowledge more valuable."
+description: "Working with AI agents has reduced the effort of documenting work in Jira while increasing the value of the knowledge captured. Drawing on our team’s experience, we rethink the role of SaaS in an era where AI agents are also users."
 cover:
   image: "/images/why-we-use-jira-more-cover.png"
   alt: "A team of people and AI agents working at a glowing Jira board while app towers collapse around them"

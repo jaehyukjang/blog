@@ -3,7 +3,7 @@ title: "AI가 SaaS를 죽인다는데, 우리 팀은 왜 Jira를 더 쓰게 됐�
 date: 2026-12-13T00:00:00+09:00
 draft: false
 tags: ["ai-agent", "jira", "saas", "engineering-culture"]
-description: "AI와 함께 일하면서 Jira에 기록하는 부담은 줄었고, 그 기록을 활용하는 사람과 에이전트는 늘었습니다. 저희 팀의 경험을 통해, 에이전트도 사용하는 SaaS의 가능성을 생각해 봅니다."
+description: "AI 에이전트와 함께 일하면서 Jira에 정보를 기록하는 부담은 줄고, 축적된 정보의 활용 가치는 높아졌습니다. 저희 팀의 경험을 바탕으로, AI 에이전트도 사용자가 되는 시대에 SaaS의 역할을 다시 생각해 보았습니다."
 cover:
   image: "/images/why-we-use-jira-more-cover.png"
   alt: "A team of people and AI agents working at a glowing Jira board while app towers collapse around them"
