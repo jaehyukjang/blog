@@ -1,0 +1,17 @@
+{{- /* Overrides Hugo's built-in GA snippet so the config call carries the page params set in extend_head.html
+       (gtag('set') does not attach custom params to page_view). Keeps the built-in Do Not Track check. */ -}}
+{{- with site.Config.Services.GoogleAnalytics.ID }}
+{{- if not site.Config.Privacy.GoogleAnalytics.Disable }}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+<script>
+  (function () {
+    var dnt = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+    if ({{ site.Config.Privacy.GoogleAnalytics.RespectDoNotTrack }} && (dnt == "1" || dnt == "yes")) return;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", {{ . }}, window.gaPageParams || {});
+  })();
+</script>
+{{- end }}
+{{- end }}

@@ -16,11 +16,17 @@
   })();
 </script>
 
-{{- /* Page-level GA4 params, set before the config call so the first page_view carries them.
+{{- /* Page-level GA4 params, passed to the config call in google_analytics.html and added to the custom events below.
        ?internal=1 marks this browser as the author's (GA traffic_type filter + GoatCounter skip); ?internal=0 clears it. */ -}}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
+  function gaEvent(name, p) {
+    var all = {}, k;
+    for (k in window.gaPageParams) all[k] = window.gaPageParams[k];
+    for (k in p) all[k] = p[k];
+    gtag("event", name, all);
+  }
   (function () {
     var url = new URL(window.location.href);
     var flag = url.searchParams.get("internal");
@@ -43,7 +49,7 @@
     params.post_slug = {{ .File.TranslationBaseName }};
     {{- end }}
     if (internal) params.traffic_type = "internal";
-    gtag("set", params);
+    window.gaPageParams = params;
   })();
 </script>
 
@@ -56,7 +62,7 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href]");
     if (!a || a.host !== window.location.host) return;
-    if (/\/index\.xml$/.test(a.pathname)) { gtag("event", "rss_click"); return; }
+    if (/\/index\.xml$/.test(a.pathname)) { gaEvent("rss_click"); return; }
     if (!/\/posts\/[^/]+\/?$/.test(a.pathname) || a.pathname === window.location.pathname) return;
     var hrs = document.querySelectorAll(".post-content hr"), lastHr = hrs[hrs.length - 1];
     var where = a.closest(".series-box") ? "series"
@@ -64,7 +70,7 @@
       : a.closest(".post-content") ? (lastHr && (lastHr.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_FOLLOWING) ? "related" : "body")
       : a.closest(".post-entry, .first-entry") ? "list"
       : "other";
-    gtag("event", "post_click", { link_url: a.pathname, link_location: where });
+    gaEvent("post_click", { link_url: a.pathname, link_location: where });
   });
 </script>
 {{- if and .IsPage (eq .Section "posts") }}
@@ -88,13 +94,13 @@
     function checkComplete() {
       if (!completed && maxDepth >= 90 && active >= completeAt) {
         completed = true;
-        gtag("event", "read_complete", { est_minutes: Math.round(estMin) });
+        gaEvent("read_complete", { est_minutes: Math.round(estMin) });
       }
     }
     function onScroll() {
       maxDepth = Math.max(maxDepth, depth());
       [25, 50, 75, 100].forEach(function (p) {
-        if (maxDepth >= p && !depthSent[p]) { depthSent[p] = true; gtag("event", "scroll_depth", { percent: p }); }
+        if (maxDepth >= p && !depthSent[p]) { depthSent[p] = true; gaEvent("scroll_depth", { percent: p }); }
       });
       checkComplete();
     }
@@ -109,7 +115,7 @@
       if (document.visibilityState !== "visible" || Date.now() - lastInput > 30000) return;
       active += 1;
       [30, 60, 120, 300].forEach(function (s) {
-        if (active >= s && !timeSent[s]) { timeSent[s] = true; gtag("event", "read_time", { seconds: s }); }
+        if (active >= s && !timeSent[s]) { timeSent[s] = true; gaEvent("read_time", { seconds: s }); }
       });
       checkComplete();
     }, 1000);
