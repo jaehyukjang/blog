@@ -15,6 +15,107 @@
     history.replaceState(history.state, "", url);
   })();
 </script>
+
+{{- /* Page-level GA4 params, set before the config call so the first page_view carries them.
+       ?internal=1 marks this browser as the author's (GA traffic_type filter + GoatCounter skip); ?internal=0 clears it. */ -}}
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  (function () {
+    var url = new URL(window.location.href);
+    var flag = url.searchParams.get("internal");
+    try {
+      if (flag === "1") { localStorage.setItem("ga_internal", "1"); localStorage.setItem("skipgc", "t"); }
+      if (flag === "0") { localStorage.removeItem("ga_internal"); localStorage.removeItem("skipgc"); }
+    } catch (e) {}
+    if (flag !== null) {
+      url.searchParams.delete("internal");
+      history.replaceState(history.state, "", url);
+    }
+    var internal = false;
+    try { internal = localStorage.getItem("ga_internal") === "1"; } catch (e) {}
+
+    var params = {
+      content_group: {{ if and .IsPage (eq .Section "posts") }}"post"{{ else }}{{ .Kind }}{{ end }},
+      post_lang: {{ .Lang }}
+    };
+    {{- if and .IsPage (eq .Section "posts") }}
+    params.post_slug = {{ .File.TranslationBaseName }};
+    {{- end }}
+    if (internal) params.traffic_type = "internal";
+    gtag("set", params);
+  })();
+</script>
+
+{{- /* Reading events on posts. GA's built-in scroll only fires at 90%, which can't separate skimming from reading.
+       - scroll_depth {percent}: 25/50/75/100
+       - read_time {seconds}: 30/60/120/300 s of active time (tab visible, input within the last 30 s)
+       - read_complete {est_minutes}: reached 90% and active time >= 40% of the estimated reading time (min 30 s)
+       Clicks (all pages): post_click {link_url, link_location} to another post, rss_click. */ -}}
+<script>
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || a.host !== window.location.host) return;
+    if (/\/index\.xml$/.test(a.pathname)) { gtag("event", "rss_click"); return; }
+    if (!/\/posts\/[^/]+\/?$/.test(a.pathname) || a.pathname === window.location.pathname) return;
+    var hrs = document.querySelectorAll(".post-content hr"), lastHr = hrs[hrs.length - 1];
+    var where = a.closest(".series-box") ? "series"
+      : a.closest(".paginav") ? "nav"
+      : a.closest(".post-content") ? (lastHr && (lastHr.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_FOLLOWING) ? "related" : "body")
+      : a.closest(".post-entry, .first-entry") ? "list"
+      : "other";
+    gtag("event", "post_click", { link_url: a.pathname, link_location: where });
+  });
+</script>
+{{- if and .IsPage (eq .Section "posts") }}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var body = document.querySelector(".post-content");
+    if (!body) return;
+
+    var text = body.innerText || "";
+    var hangul = (text.match(/[가-힣]/g) || []).length;
+    var estMin = hangul > text.length * 0.3 ? hangul / 500 : text.split(/\s+/).length / 230;
+    var completeAt = Math.max(30, estMin * 60 * 0.4);
+
+    var depthSent = {}, timeSent = {}, maxDepth = 0, active = 0, lastInput = Date.now(), completed = false;
+
+    function depth() {
+      var rect = body.getBoundingClientRect();
+      var seen = window.innerHeight - rect.top;
+      return Math.min(100, Math.max(0, seen / rect.height * 100));
+    }
+    function checkComplete() {
+      if (!completed && maxDepth >= 90 && active >= completeAt) {
+        completed = true;
+        gtag("event", "read_complete", { est_minutes: Math.round(estMin) });
+      }
+    }
+    function onScroll() {
+      maxDepth = Math.max(maxDepth, depth());
+      [25, 50, 75, 100].forEach(function (p) {
+        if (maxDepth >= p && !depthSent[p]) { depthSent[p] = true; gtag("event", "scroll_depth", { percent: p }); }
+      });
+      checkComplete();
+    }
+
+    ["scroll", "mousemove", "keydown", "touchstart", "click"].forEach(function (ev) {
+      window.addEventListener(ev, function () { lastInput = Date.now(); }, { passive: true });
+    });
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    setInterval(function () {
+      if (document.visibilityState !== "visible" || Date.now() - lastInput > 30000) return;
+      active += 1;
+      [30, 60, 120, 300].forEach(function (s) {
+        if (active >= s && !timeSent[s]) { timeSent[s] = true; gtag("event", "read_time", { seconds: s }); }
+      });
+      checkComplete();
+    }, 1000);
+  });
+</script>
+{{- end }}
 {{- end }}
 
 {{- /* hideDescription: keep description for meta tags/SEO but don't render it under the title. */ -}}
